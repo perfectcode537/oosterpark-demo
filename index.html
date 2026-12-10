@@ -2,47 +2,68 @@
 <html lang="nl">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="robots" content="noindex, nofollow" />
-    <title>OVA City - Oosterpark demo</title>
+    <meta name="theme-color" content="#00152b" />
+    <title>OVA City - Oosterpark</title>
     <link rel="icon" href="data:," />
-    <script type="module" crossorigin src="./assets/index-Dc0UAUFW.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BfwHa403.css">
+    <script type="module" crossorigin src="./assets/index-CeUM8BQ3.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-ChYWvl01.css">
   </head>
   <body>
     <div id="app">
-      <header class="topbar">
-        <div class="brand">
-          <span class="logo">OVA <b>City</b></span>
-          <span class="crumb" id="crumb"></span>
-        </div>
-        <div class="top-actions">
-          <div class="xp-pill" id="xp"><span class="xp-icon">★</span><span id="xpValue">0</span> XP</div>
-          <div class="seg" id="langSwitch">
-            <button data-lang="nl" class="on">NL</button>
-            <button data-lang="en">EN</button>
+      <main class="stage" id="stage">
+        <div class="stage-bg" id="stageBg"></div>
+        <div id="game"></div>
+        <div class="letterbox" aria-hidden="true"><i></i><i></i></div>
+        <div class="fx" id="fx" aria-live="polite"></div>
+
+        <header class="hud" id="hud">
+          <div class="hud-l">
+            <div class="mark" id="mark"></div>
+            <div class="gauge" id="gauge"></div>
           </div>
-          <button class="icon-btn" id="soundBtn" aria-label="Sound"></button>
-          <button class="icon-btn" id="fsBtn" aria-label="Full screen"></button>
-          <button class="btn ghost small" id="editorBtn">Editor</button>
-        </div>
-      </header>
-      <main class="stage">
-        <section class="scene-wrap">
-          <div id="game"></div>
-          <div class="start" id="start">
-            <div class="start-card">
-              <div class="start-loc" id="startLoc"></div>
-              <h1 id="startTitle"></h1>
-              <p id="startHint"></p>
-              <button class="btn primary big" id="startBtn"></button>
+          <div class="hud-c"><div class="pips" id="pips"></div></div>
+          <div class="hud-r">
+            <div class="xp" id="xp" title="XP"><span class="xp-shield" id="xpShield"></span><b id="xpValue">0</b><small>XP</small></div>
+            <div class="seg" id="langSwitch">
+              <button data-lang="nl" class="on">NL</button>
+              <button data-lang="en">EN</button>
             </div>
+            <button class="hud-btn" id="soundBtn" type="button" aria-label="Sound"></button>
+            <button class="hud-btn" id="fsBtn" type="button" aria-label="Full screen"></button>
+            <button class="hud-btn wide" id="editorBtn" type="button"></button>
           </div>
+        </header>
+
+        <section class="deck" id="deck"></section>
+        <section class="report" id="report" hidden></section>
+
+        <section class="title-screen" id="start">
+          <div class="ts-bg" id="startBg"></div>
+          <div class="ts-shade"></div>
+          <div class="ts-top"><div class="mark big" id="startMark"></div></div>
+          <div class="ts-body">
+            <div class="ts-kicker" id="startLoc"></div>
+            <div class="ts-place" id="startPlace"></div>
+            <h1 class="ts-title" id="startTitle"></h1>
+            <p class="ts-hint" id="startHint"></p>
+            <div class="ts-brief">
+              <span class="ts-brief-tag" id="briefTag"></span>
+              <p id="startGoal"></p>
+            </div>
+            <ul class="ts-rules" id="startRules"></ul>
+            <div class="ts-cta">
+              <button class="cta big" id="startBtn" type="button"></button>
+              <span class="ts-enter" id="startEnter"></span>
+            </div>
+            <p class="ts-sound" id="startSound"></p>
+          </div>
+          <p class="ts-note" id="note"></p>
+          <p class="ts-rotate" id="rotateHint"></p>
         </section>
-        <aside class="panel" id="panel"></aside>
-        <aside class="editor" id="editor" hidden></aside>
       </main>
-      <footer class="note" id="note"></footer>
+      <aside class="editor" id="editor" hidden></aside>
     </div>
   </body>
 </html>
