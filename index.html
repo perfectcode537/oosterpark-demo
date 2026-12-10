@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>OVA City - Oosterpark demo</title>
+    <link rel="icon" href="data:," />
+    <script type="module" crossorigin src="./assets/index-CCK509j2.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-mL1OUE5h.css">
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <div class="brand">
+          <span class="logo">OVA <b>City</b></span>
+          <span class="crumb" id="crumb"></span>
+        </div>
+        <div class="top-actions">
+          <div class="xp-pill" id="xp"><span class="xp-icon">★</span><span id="xpValue">0</span> XP</div>
+          <div class="seg" id="langSwitch">
+            <button data-lang="nl" class="on">NL</button>
+            <button data-lang="en">EN</button>
+          </div>
+          <button class="icon-btn" id="soundBtn" aria-label="Sound"></button>
+          <button class="btn ghost small" id="editorBtn">Editor</button>
+        </div>
+      </header>
+      <main class="stage">
+        <section class="scene-wrap">
+          <div id="game"></div>
+          <div class="start" id="start">
+            <div class="start-card">
+              <div class="start-loc" id="startLoc"></div>
+              <h1 id="startTitle"></h1>
+              <p id="startHint"></p>
+              <button class="btn primary big" id="startBtn"></button>
+            </div>
+          </div>
+        </section>
+        <aside class="panel" id="panel"></aside>
+        <aside class="editor" id="editor" hidden></aside>
+      </main>
+      <footer class="note" id="note"></footer>
+    </div>
+  </body>
+</html>
